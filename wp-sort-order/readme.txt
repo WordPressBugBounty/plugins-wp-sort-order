@@ -1,14 +1,14 @@
 === WP Sort Order ===
 Contributors: fahadmahmood, invoicepress
-Tags: taxonomy order, user order, plugins order, post order
+Tags: sort order, taxonomy order, post order, user order, drag and drop
 Requires at least: 6.0
 Tested up to: 7.1
-Stable tag: 1.3.7
+Stable tag: 1.3.8
 Requires PHP: 7.4
 License: GPL2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Order terms (Users, Posts, Pages, Custom Post Types and Custom Taxonomies) using a Drag and Drop with jQuery ui Sortable.
+Set the order of posts, pages, custom post types, taxonomy terms, users and plugins with simple drag and drop.
 
 == Description ==
 
@@ -103,6 +103,10 @@ add_action( 'pre_get_posts', 'my_filter' );
 `
 
 == Changelog ==
+= 1.3.8 =
+* Improved the short description and wording of the plugin listing.
+* Tags updated to five relevant keywords.
+* Version bump to 1.3.8.
 = 1.3.7 =
 * Tested up to WordPress 7.1. Requires WordPress 6.0 and PHP 7.4 or newer.
 * Security: every SQL query is prepared; capability + nonce checks on all settings and AJAX actions; per-item permission checks (edit_post / edit_term / edit_user); whitelisted settings input; safe redirects; escaped output; no nonce exposed on the front end.
@@ -162,6 +166,8 @@ Security: Hardened plugin against SQL injection, XSS, CSRF, LFI, and privilege e
 Initial Release
 
 == Upgrade Notice ==
+= 1.3.8 =
+Improves the plugin listing wording and tags. Plugin code is unchanged apart from the version number. Recommended for all users on WordPress 6.0+ and PHP 7.4+.
 = 1.3.7 =
 Security hardening, WordPress 7.1 compatibility and fixes. Requires WordPress 6.0+ and PHP 7.4+.
 = 1.3.6 =

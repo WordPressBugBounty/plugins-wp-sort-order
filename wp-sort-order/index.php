@@ -9,8 +9,8 @@
  * @wordpress-plugin
  * Plugin Name:       WP Sort Order
  * Plugin URI:        https://androidbubble.com/blog/wordpress/plugins/wp-sort-order
- * Description:       Order plugins, terms (Users, Posts, Pages, Custom Post Types and Custom Taxonomies) using Drag and Drop with jQuery UI Sortable.
- * Version:           1.3.7
+ * Description:       Set the order of posts, pages, custom post types, taxonomy terms, users and plugins with simple drag and drop.
+ * Version:           1.3.8
  * Requires at least: 6.0
  * Tested up to:      7.1
  * Requires PHP:      7.4
@@ -27,7 +27,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'WPSO_VERSION' ) ) {
-	define( 'WPSO_VERSION', '1.3.7' );
+	define( 'WPSO_VERSION', '1.3.8' );
 }
 if ( ! defined( 'WPSO_FILE' ) ) {
 	define( 'WPSO_FILE', __FILE__ );
